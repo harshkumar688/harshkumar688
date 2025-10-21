@@ -48,8 +48,6 @@
   </div>
 </div>
 
-*(Swipe left/right to view all)*
-
 ---
 
 ## 📈 GitHub Stats
