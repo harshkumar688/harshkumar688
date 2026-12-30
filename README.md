@@ -1,102 +1,50 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=32&duration=2500&pause=1000&color=00BFFF,FF1493,FFD700&center=true&vCenter=true&width=650&lines=%F0%9F%91%8B+Hey+there%2C+I'm+Harsh+Prajapati!;Data+Analyst+%7C+BI+Analyst" alt="Hey there, I'm Harsh Prajapati! Data Analyst | BI Analyst" />
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>Data Analyst | BI Analyst</strong><br/>
-  📍 Hyderabad, India &nbsp;•&nbsp; 🎓 B.Tech CSE (Data Science), 2023–2027
-</p>
+# Hi, I'm Harsh Prajapati 👋
 
----
+**Data Analyst | BI Analyst**  
+Hyderabad, India · B.Tech CSE (Data Science), 2023–2027 (CGPA: 8.2/10)
 
-## 👋 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshprajapati0688)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://harshprajapati0688.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:harshk4882@gmail.com)
 
-I'm a final-year B.Tech Computer Science (Data Science) student passionate about turning raw data into clear, decision-ready business insights.
-
-- 📊 **Data Analyst Intern at VOIS** (Aug 2026 – Sep 2026) — analyzed **50,000+** records, automated data cleaning, and built **4** interactive Power BI dashboards with **20+** DAX measures on a star-schema model.
-- 🧠 Strong foundation in **Data Cleaning, EDA, Hypothesis Testing, AOV & Cohort Analysis, Forecasting, KPI Reporting, and Data Storytelling**.
-- 🛠️ Daily toolkit: **SQL, Python (Pandas, NumPy), Power BI (DAX, Power Query), Tableau, Excel, and Google Sheets**.
-- 🎯 Actively seeking **Data Analyst** and **BI Analyst** internships and full-time roles.
+</div>
 
 ---
 
-## 💼 Experience
+### About Me
 
-### **Data Analyst Intern** — *VOIS (Remote)* | *Aug 2026 – Sep 2026*
-- Analyzed **50,000+** multi-dimensional records using **Python, Pandas, and NumPy**, applying EDA and hypothesis testing to surface **12+** actionable business insights.
-- Automated data cleaning, validation, and standardization workflows, reducing preparation time by **35%** and eliminating **98%+** of missing/duplicate anomalies.
-- Built **4** interactive **Power BI** dashboards with **20+ DAX measures** on a **star-schema** data model, tracking **15+** executive KPIs in real time.
-- Delivered structured data storytelling with **Power BI, Matplotlib, and Seaborn**, improving stakeholder reporting turnaround by **30%**.
+I turn raw data into clear, decision-ready business insights using **SQL, Python, Power BI, and Tableau**. Currently focused on end-to-end analytics, KPI dashboards, and business storytelling — open to **Data Analyst** and **BI Analyst** roles.
 
 ---
 
-## 📂 Featured Projects
+### Experience
 
-| Project | Focus | Stack |
+- **Data Analyst Intern · VOIS** *(Aug 2026 – Sep 2026, Remote)*  
+  Analyzed **50,000+** records with Python & Pandas, cut data-prep time by **35%**, and built **4** Power BI dashboards (**20+ DAX measures**, star-schema) tracking **15+** executive KPIs.
+
+---
+
+### Selected Projects
+
+| Project | What it does | Tools |
 | --- | --- | --- |
-| [**Customer Trends End-to-End Analysis**](https://github.com/harshkumar688/customer-trends-data-analysis-SQL-Python-PowerBI) | Customer intelligence on **3,900+** transactions: cohort segmentation, discount leakage, and **15%+** margin optimization opportunities | `SQL` `Python` `Power BI` `DAX` |
-| [**Multi-Domain BI & Sales Analytics Portfolio**](https://github.com/harshkumar688/data-analyst-project-portfolio) | Centralized BI suite covering **14** real-world domains (E-Commerce, Hospitality, HR, Blinkit, Swiggy, Banking) and **50+** KPIs | `Power BI` `Tableau` `SQL` `Excel` |
-| [**Retail & Customer Shopping Trends Analytics**](https://github.com/harshkumar688/Data_Analytics_Project) | AOV drivers, cohort retention, and category profitability analysis for pricing and bundling decisions | `SQL` `Python` `Power BI` `DAX` |
-| [**Zomato Restaurant & Delivery Market Analysis**](https://github.com/harshkumar688/Zomato-Restaurant-analysis) | Restaurant ratings, pricing tiers, cuisine demand, and delivery performance insights across markets | `Python` `SQL` `Power BI` |
+| [**Customer Trends Analysis**](https://github.com/harshkumar688/customer-trends-data-analysis-SQL-Python-PowerBI) | Cohort segmentation & margin-leakage analysis on **3,900+** retail transactions | `SQL` `Python` `Power BI` |
+| [**BI & Sales Analytics Portfolio**](https://github.com/harshkumar688/data-analyst-project-portfolio) | **14** domain dashboards (E-Commerce, HR, Hospitality, Banking, Swiggy, Blinkit) & **50+** KPIs | `Power BI` `Tableau` `SQL` `Excel` |
+| [**Retail Shopping Trends**](https://github.com/harshkumar688/Data_Analytics_Project) | AOV drivers, repeat-customer retention, and category profitability analysis | `SQL` `Python` `Power BI` |
+| [**Zomato Market Analysis**](https://github.com/harshkumar688/Zomato-Restaurant-analysis) | Restaurant ratings, pricing tiers, cuisine demand, and delivery performance | `Python` `SQL` `Power BI` |
 
 ---
 
-## 🧰 Tech Stack
+### Skills
 
-<p align="center">
-  <!-- Analytics & Querying -->
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
-  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
-
-  <br/>
-
-  <!-- BI & Visualization -->
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
-
-  <br/>
-
-  <!-- Databases & Tools -->
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+- **Analytics & Querying:** SQL, Python (Pandas, NumPy), Excel, Google Sheets, EDA, Hypothesis Testing, Cohort & AOV Analysis, Forecasting
+- **BI & Visualization:** Power BI (DAX, Power Query, Star-Schema), Tableau, Matplotlib, Seaborn
+- **Databases & Tools:** MySQL, PostgreSQL, BigQuery, Jupyter Notebook, Git, GitHub
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=harshkumar688&theme=radical" alt="GitHub Streak" height="175px"/>
-</p>
-
----
-
-## 🌍 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/harshprajapati0688" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://harshprajapati0688.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:harshk4882@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <em>"Data is powerful when it tells a story — I'm here to make that story meaningful."</em>
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=harshkumar688&theme=radical&hide_border=true" alt="GitHub Streak" height="165"/>
+</div>
