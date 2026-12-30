@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Data Analyst | BI Analyst</strong><br/>
-  📍 Hyderabad, India &nbsp;•&nbsp; 🎓 B.Tech CSE (Data Science), 2023–2027 (CGPA: 8.2/10)
+  📍 Hyderabad, India &nbsp;•&nbsp; 🎓 B.Tech CSE (Data Science), 2023–202
 </p>
 
 ---
