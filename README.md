@@ -76,8 +76,7 @@ I'm a final-year B.Tech Computer Science (Data Science) student passionate about
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshkumar688&show_icons=true&theme=radical" alt="Harsh's GitHub stats" height="160px"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshkumar688&theme=radical" alt="GitHub Streak" height="160px"/>
+  <img src="https://streak-stats.demolab.com?user=harshkumar688&theme=radical" alt="GitHub Streak" height="175px"/>
 </p>
 
 ---
