@@ -36,7 +36,6 @@
   </style>
   <rect class="card" x="0.75" y="0.75" width="628.5" height="298.5" rx="16" />
   <text x="32" y="38" class="muted" font-size="14" font-weight="700">LANGUAGES (1 SQ = 1%)</text>
-  <rect class="badge-bg" x="504" y="20" width="96" height="24" rx="12"/><text class="badge-txt" x="552" y="36" text-anchor="middle">Sample data</text>
   <rect x="32" y="62" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.00s ease-in-out infinite both"/>
   <rect x="53" y="62" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.02s ease-in-out infinite both"/>
   <rect x="74" y="62" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.04s ease-in-out infinite both"/>
@@ -79,80 +78,80 @@
   <rect x="221" y="125" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.70s ease-in-out infinite both"/>
   <rect x="32" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.72s ease-in-out infinite both"/>
   <rect x="53" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.74s ease-in-out infinite both"/>
-  <rect x="74" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.76s ease-in-out infinite both"/>
-  <rect x="95" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.77s ease-in-out infinite both"/>
-  <rect x="116" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.79s ease-in-out infinite both"/>
-  <rect x="137" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.81s ease-in-out infinite both"/>
-  <rect x="158" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.83s ease-in-out infinite both"/>
-  <rect x="179" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.85s ease-in-out infinite both"/>
-  <rect x="200" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.86s ease-in-out infinite both"/>
-  <rect x="221" y="146" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.88s ease-in-out infinite both"/>
-  <rect x="32" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.90s ease-in-out infinite both"/>
-  <rect x="53" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.92s ease-in-out infinite both"/>
-  <rect x="74" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.94s ease-in-out infinite both"/>
-  <rect x="95" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.95s ease-in-out infinite both"/>
-  <rect x="116" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.97s ease-in-out infinite both"/>
-  <rect x="137" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.99s ease-in-out infinite both"/>
-  <rect x="158" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.01s ease-in-out infinite both"/>
-  <rect x="179" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.03s ease-in-out infinite both"/>
-  <rect x="200" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.04s ease-in-out infinite both"/>
-  <rect x="221" y="167" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.06s ease-in-out infinite both"/>
-  <rect x="32" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.08s ease-in-out infinite both"/>
-  <rect x="53" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.10s ease-in-out infinite both"/>
-  <rect x="74" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.12s ease-in-out infinite both"/>
-  <rect x="95" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.13s ease-in-out infinite both"/>
-  <rect x="116" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.15s ease-in-out infinite both"/>
-  <rect x="137" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.17s ease-in-out infinite both"/>
-  <rect x="158" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.19s ease-in-out infinite both"/>
-  <rect x="179" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.21s ease-in-out infinite both"/>
-  <rect x="200" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.22s ease-in-out infinite both"/>
-  <rect x="221" y="188" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.24s ease-in-out infinite both"/>
-  <rect x="32" y="209" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.26s ease-in-out infinite both"/>
-  <rect x="53" y="209" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.28s ease-in-out infinite both"/>
-  <rect x="74" y="209" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.30s ease-in-out infinite both"/>
-  <rect x="95" y="209" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.31s ease-in-out infinite both"/>
-  <rect x="116" y="209" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.33s ease-in-out infinite both"/>
-  <rect x="137" y="209" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.35s ease-in-out infinite both"/>
-  <rect x="158" y="209" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.37s ease-in-out infinite both"/>
-  <rect x="179" y="209" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.39s ease-in-out infinite both"/>
-  <rect x="200" y="209" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.40s ease-in-out infinite both"/>
-  <rect x="221" y="209" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.42s ease-in-out infinite both"/>
-  <rect x="32" y="230" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.44s ease-in-out infinite both"/>
-  <rect x="53" y="230" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.46s ease-in-out infinite both"/>
-  <rect x="74" y="230" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.48s ease-in-out infinite both"/>
-  <rect x="95" y="230" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.49s ease-in-out infinite both"/>
-  <rect x="116" y="230" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.51s ease-in-out infinite both"/>
-  <rect x="137" y="230" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.53s ease-in-out infinite both"/>
-  <rect x="158" y="230" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.55s ease-in-out infinite both"/>
-  <rect x="179" y="230" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.57s ease-in-out infinite both"/>
-  <rect x="200" y="230" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.58s ease-in-out infinite both"/>
-  <rect x="221" y="230" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.60s ease-in-out infinite both"/>
-  <rect x="32" y="251" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.62s ease-in-out infinite both"/>
-  <rect x="53" y="251" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.64s ease-in-out infinite both"/>
-  <rect x="74" y="251" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.66s ease-in-out infinite both"/>
-  <rect x="95" y="251" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.67s ease-in-out infinite both"/>
-  <rect x="116" y="251" width="18" height="18" rx="4" fill="#7A5E5A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.69s ease-in-out infinite both"/>
-  <rect x="137" y="251" width="18" height="18" rx="4" fill="#7A5E5A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.71s ease-in-out infinite both"/>
-  <rect x="158" y="251" width="18" height="18" rx="4" fill="#7A5E5A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.73s ease-in-out infinite both"/>
-  <rect x="179" y="251" width="18" height="18" rx="4" fill="#7A5E5A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.75s ease-in-out infinite both"/>
-  <rect x="200" y="251" width="18" height="18" rx="4" fill="#7A5E5A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.76s ease-in-out infinite both"/>
+  <rect x="74" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.76s ease-in-out infinite both"/>
+  <rect x="95" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.77s ease-in-out infinite both"/>
+  <rect x="116" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.79s ease-in-out infinite both"/>
+  <rect x="137" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.81s ease-in-out infinite both"/>
+  <rect x="158" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.83s ease-in-out infinite both"/>
+  <rect x="179" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.85s ease-in-out infinite both"/>
+  <rect x="200" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.86s ease-in-out infinite both"/>
+  <rect x="221" y="146" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.88s ease-in-out infinite both"/>
+  <rect x="32" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.90s ease-in-out infinite both"/>
+  <rect x="53" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.92s ease-in-out infinite both"/>
+  <rect x="74" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.94s ease-in-out infinite both"/>
+  <rect x="95" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.95s ease-in-out infinite both"/>
+  <rect x="116" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.97s ease-in-out infinite both"/>
+  <rect x="137" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 0.99s ease-in-out infinite both"/>
+  <rect x="158" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.01s ease-in-out infinite both"/>
+  <rect x="179" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.03s ease-in-out infinite both"/>
+  <rect x="200" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.04s ease-in-out infinite both"/>
+  <rect x="221" y="167" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.06s ease-in-out infinite both"/>
+  <rect x="32" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.08s ease-in-out infinite both"/>
+  <rect x="53" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.10s ease-in-out infinite both"/>
+  <rect x="74" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.12s ease-in-out infinite both"/>
+  <rect x="95" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.13s ease-in-out infinite both"/>
+  <rect x="116" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.15s ease-in-out infinite both"/>
+  <rect x="137" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.17s ease-in-out infinite both"/>
+  <rect x="158" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.19s ease-in-out infinite both"/>
+  <rect x="179" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.21s ease-in-out infinite both"/>
+  <rect x="200" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.22s ease-in-out infinite both"/>
+  <rect x="221" y="188" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.24s ease-in-out infinite both"/>
+  <rect x="32" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.26s ease-in-out infinite both"/>
+  <rect x="53" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.28s ease-in-out infinite both"/>
+  <rect x="74" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.30s ease-in-out infinite both"/>
+  <rect x="95" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.31s ease-in-out infinite both"/>
+  <rect x="116" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.33s ease-in-out infinite both"/>
+  <rect x="137" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.35s ease-in-out infinite both"/>
+  <rect x="158" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.37s ease-in-out infinite both"/>
+  <rect x="179" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.39s ease-in-out infinite both"/>
+  <rect x="200" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.40s ease-in-out infinite both"/>
+  <rect x="221" y="209" width="18" height="18" rx="4" fill="#9A0B10" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.42s ease-in-out infinite both"/>
+  <rect x="32" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.44s ease-in-out infinite both"/>
+  <rect x="53" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.46s ease-in-out infinite both"/>
+  <rect x="74" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.48s ease-in-out infinite both"/>
+  <rect x="95" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.49s ease-in-out infinite both"/>
+  <rect x="116" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.51s ease-in-out infinite both"/>
+  <rect x="137" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.53s ease-in-out infinite both"/>
+  <rect x="158" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.55s ease-in-out infinite both"/>
+  <rect x="179" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.57s ease-in-out infinite both"/>
+  <rect x="200" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.58s ease-in-out infinite both"/>
+  <rect x="221" y="230" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.60s ease-in-out infinite both"/>
+  <rect x="32" y="251" width="18" height="18" rx="4" fill="#E1141A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.62s ease-in-out infinite both"/>
+  <rect x="53" y="251" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.64s ease-in-out infinite both"/>
+  <rect x="74" y="251" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.66s ease-in-out infinite both"/>
+  <rect x="95" y="251" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.67s ease-in-out infinite both"/>
+  <rect x="116" y="251" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.69s ease-in-out infinite both"/>
+  <rect x="137" y="251" width="18" height="18" rx="4" fill="#F08A80" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.71s ease-in-out infinite both"/>
+  <rect x="158" y="251" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.73s ease-in-out infinite both"/>
+  <rect x="179" y="251" width="18" height="18" rx="4" fill="#C84B31" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.75s ease-in-out infinite both"/>
+  <rect x="200" y="251" width="18" height="18" rx="4" fill="#F7C6BF" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.76s ease-in-out infinite both"/>
   <rect x="221" y="251" width="18" height="18" rx="4" fill="#7A5E5A" style="transform-box:fill-box;transform-origin:center;animation:popIn 12s 1.78s ease-in-out infinite both"/>
   <rect x="276" y="75" width="14" height="14" rx="3" fill="#9A0B10"/>
-  <text x="300" y="87" class="txt" font-size="14">Python</text>
-  <text x="594" y="87" class="muted" font-size="14" text-anchor="end">42%</text>
+  <text x="300" y="87" class="txt" font-size="14">Jupyter Notebook</text>
+  <text x="594" y="87" class="muted" font-size="14" text-anchor="end">80%</text>
   <rect x="276" y="106" width="14" height="14" rx="3" fill="#E1141A"/>
-  <text x="300" y="118" class="txt" font-size="14">SQL</text>
-  <text x="594" y="118" class="muted" font-size="14" text-anchor="end">18%</text>
+  <text x="300" y="118" class="txt" font-size="14">Python</text>
+  <text x="594" y="118" class="muted" font-size="14" text-anchor="end">11%</text>
   <rect x="276" y="137" width="14" height="14" rx="3" fill="#F08A80"/>
-  <text x="300" y="149" class="txt" font-size="14">Jupyter</text>
-  <text x="594" y="149" class="muted" font-size="14" text-anchor="end">15%</text>
+  <text x="300" y="149" class="txt" font-size="14">HTML</text>
+  <text x="594" y="149" class="muted" font-size="14" text-anchor="end">5%</text>
   <rect x="276" y="168" width="14" height="14" rx="3" fill="#C84B31"/>
-  <text x="300" y="180" class="txt" font-size="14">JavaScript</text>
-  <text x="594" y="180" class="muted" font-size="14" text-anchor="end">11%</text>
+  <text x="300" y="180" class="txt" font-size="14">Java</text>
+  <text x="594" y="180" class="muted" font-size="14" text-anchor="end">2%</text>
   <rect x="276" y="199" width="14" height="14" rx="3" fill="#F7C6BF"/>
-  <text x="300" y="211" class="txt" font-size="14">Power BI</text>
-  <text x="594" y="211" class="muted" font-size="14" text-anchor="end">8%</text>
+  <text x="300" y="211" class="txt" font-size="14">TypeScript</text>
+  <text x="594" y="211" class="muted" font-size="14" text-anchor="end">1%</text>
   <rect x="276" y="230" width="14" height="14" rx="3" fill="#7A5E5A"/>
-  <text x="300" y="242" class="txt" font-size="14">HTML/CSS</text>
-  <text x="594" y="242" class="muted" font-size="14" text-anchor="end">6%</text>
+  <text x="300" y="242" class="txt" font-size="14">CSS</text>
+  <text x="594" y="242" class="muted" font-size="14" text-anchor="end">1%</text>
 </svg>
