@@ -73,17 +73,6 @@ I'm a final-year B.Tech Computer Science (Data Science) student passionate about
 
 ---
 
-## 📜 Certifications
-
-- **Analyzing and Visualizing Data with Microsoft Power BI** — *Microsoft* (Oct 2026)
-- **Get Started with SQL Analytics and BI on Databricks** — *Databricks* (Jul 2026)
-- **Power BI Data Modelling Basics** — *Microsoft* (Jul 2026)
-- **Hands-On Data Visualization with Microsoft Power BI** — *Infosys Springboard* (Jul 2026)
-- **Statistics for Data Science** — *Infosys Springboard* (Jul 2026)
-- **Agile Project Management** — *HP* (Mar 2026)
-
----
-
 ## 📈 GitHub Stats
 
 <p align="center">
